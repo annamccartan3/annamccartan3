@@ -10,6 +10,15 @@ I'm **Anna**, a master's student in **Bioinformatics & Computational Biology** a
 - **Tools**: Git/GitHub, AWS, Snowflake, Streamlit, Sisense
 - **Libraries**: Bioconductor, pandas, scikit-learn, matplotlib
 - **Focus Areas**: NGS data analysis, ML classification, computational biology pipelines
+
+---
+
+### Relevant Coursework
+
+- **Statistics**: applying hypothesis testing, time-series, resampling, and regression to messy datasets in R
+- **Relational Databases**: best practices for database design, management, and querying (SQL, primary keys, joins)
+- **Dynamic Machine Learning**: modeling real-world problems with fully-connected, recurrent, and convolutional neural networks in a Unix/Linux-based environment
+
 ---
 
 ### Featured Projects
