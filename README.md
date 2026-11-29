@@ -25,7 +25,7 @@ I'm **Anna**, a master's graduate with a degree in **Bioinformatics & Computatio
 
 | Project | Description |
 |--------|-------------|
-| [**ML Analysis of a Novel Vaginal Microbiome Database**](https://github.com/annamccartan3/vaginal-microbiome-database) | A database of 2000+ vaginal microbiome samples, quality filtered and mined for significant associations with age and pregnancy. |
+| [**Vaginal Microbiome Database**](https://github.com/annamccartan3/vaginal-microbiome-database) | A database of 2000+ vaginal microbiome samples, quality filtered and mined for significant associations with age and pregnancy. |
 | [**Leaderless Translation**](https://github.com/Champion-Lab/leaderlessTranslation) | Quantify and visualize leaderless translation efficiency in bacteria with this flexible script. |
 | [**Portfolio**](https://github.com/annamccartan3/MCCARTAN-Data-Science-Portfolio) | Explore all of my bioinformatics and ML projects! |
 
